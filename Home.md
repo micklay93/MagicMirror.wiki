@@ -2,12 +2,24 @@ Welcome to the MagicMirror wiki!
 
 ## MagicMirror
 
+### Hardware
+* Raspberry Pi 4 Model B 2GB RAM
+* Monitor Display
+* [SD Card](https://www.amazon.co.uk/gp/product/B073JWXGNT/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+* [USB Type C](https://www.amazon.co.uk/gp/product/B07D7PM1VN/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1) cable for power
+* [Micro HMDI to HMDI](https://www.amazon.co.uk/gp/product/B014I8TZXW/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
+
+<IMAGE OF MIRROR HERE>
+
+#### modules:
+*
+*
 
 #### crontab schedules:
 `crontab -e`
 
 ```
-0 * * * * /home/pi/Camera/adownloadDailyFootage.sh
+0 * * * * /home/pi/Camera/downloadDailyFootage.sh
 
 0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
 ```
@@ -17,9 +29,16 @@ Welcome to the MagicMirror wiki!
 
 ## Google Home Doorbell
 
-Node-RED
+### Hardware
+* [RF Reciever Kit](https://www.amazon.co.uk/gp/product/B00UL3FRGS/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) or standalone RXB6 433MHz wireless receiver
+* [Doorbell](https://www.amazon.co.uk/gp/product/B01LQBRJFA/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) that transmits correct frequency
+* [Wiring](https://www.amazon.co.uk/gp/product/B01ERP6WL4/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1) if needed
 
-[Cast Module](https://github.com/Hypnos3/node-red-contrib-cast)
+<IMAGE OF NODE_RED FLOW HERE>
+
+To control text-to-speech from node-RED to your Google Home device, use the [Cast Module](https://github.com/Hypnos3/node-red-contrib-cast) module.
+
+Node-RED Flow:
 
 ```json
 [{
