@@ -45,6 +45,7 @@ Welcome to the MagicMirror wiki!
 
 ### Software
 * [Pushover](https://pushover.net/) used for device notifications
+* [Node-RED as a Service](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service)
 
 <IMAGE OF NODE_RED FLOW HERE>
 
