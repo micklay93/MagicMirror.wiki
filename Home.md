@@ -52,7 +52,7 @@ Welcome to the MagicMirror wiki!
 * [Pushover](https://pushover.net/) used for device notifications
 * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a service for controlling Google Home devices
 
-<IMAGE OF NODE_RED FLOW HERE>
+<img src="images/nodeREDflow.png" width="480">
 
 To control text-to-speech from node-RED to your Google Home device, use the [Cast Module](https://github.com/Hypnos3/node-red-contrib-cast) module.
 
