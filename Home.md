@@ -45,7 +45,7 @@ Welcome to the MagicMirror wiki!
 
 ### Software
 * [Pushover](https://pushover.net/) used for device notifications
-* [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a Service for controlling Google Home devices
+* [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a service for controlling Google Home devices
 
 <IMAGE OF NODE_RED FLOW HERE>
 
