@@ -14,7 +14,7 @@ Welcome to the MagicMirror wiki!
 ### Hardware :hammer_and_wrench:
 * Raspberry Pi 4 Model B 2GB RAM
 * Monitor Display
-* [SD Card](https://www.amazon.co.uk/gp/product/B073JWXGNT/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+* [SD Card](https://www.amazon.co.uk/gp/product/B073JYC4XM/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&th=1)
 * [USB Type C](https://www.amazon.co.uk/gp/product/B07D7PM1VN/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1) cable for power
 * [Micro HMDI to HMDI](https://www.amazon.co.uk/gp/product/B014I8TZXW/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
 
