@@ -4,7 +4,7 @@ Welcome to the MagicMirror wiki!
 
 * [MagicMirror](#Magicmirror-sparkles)
 * [Google Home Doorbell](#google-home-doorbell-door-bell)
-* [Security Camera](#security-camera)
+* [Security Camera](#security-camera-video-camera)
 
 
 ***
@@ -262,7 +262,7 @@ Node-RED Flow:
 
 ***
 
-## Security Camera
+## Security Camera :video_camera:
 
 
 ***
