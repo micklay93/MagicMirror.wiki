@@ -49,7 +49,7 @@ To control text-to-speech from node-RED to your Google Home device, use the [Cas
 
 Node-RED Flow:
 
-```json
+```yaml
 [{
   "id": "e28d3a41.600118",
   "type": "tab",
