@@ -4,7 +4,7 @@ Welcome to the MagicMirror wiki!
 
 * [MagicMirror](mMagicmirror)
 * [Google Home Doorbell](#google-home-doorbell)
-* [ Security Camera](#security-camera)
+* [Security Camera](#security-camera)
 
 
 ***
