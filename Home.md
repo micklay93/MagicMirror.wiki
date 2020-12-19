@@ -27,6 +27,12 @@ Welcome to the MagicMirror wiki!
 `crontab -e`
 
 ```
+30 22 * * * /home/pi/powerOffScreen.sh
+
+30 7 * * * /home/pi/powerOnScreen.sh
+
+31 7 * * * /home/pi/truncateLogFiles.sh
+
 0 * * * * /home/pi/Camera/downloadDailyFootage.sh
 
 0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
