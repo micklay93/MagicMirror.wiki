@@ -12,8 +12,8 @@ Welcome to the MagicMirror wiki!
 ## MagicMirror :sparkles:
 
 [ ![MagicMirror](images/MagicMirror.png) ](images/MagicMirror.png)
+<img src="images/MagicMirror.png" width="48">
 
-img[alt=MagicMirror] { width: 200px; }
 ### Hardware :hammer_and_wrench:
 * Raspberry Pi 4 Model B 2GB RAM
 * Monitor Display
