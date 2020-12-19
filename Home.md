@@ -2,7 +2,7 @@ Welcome to the MagicMirror wiki!
 
 ## Table of Contents
 
-* [MagicMirror](mMagicmirror)
+* [MagicMirror](#Magicmirror)
 * [Google Home Doorbell](#google-home-doorbell)
 * [Security Camera](#security-camera)
 
