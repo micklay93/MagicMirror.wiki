@@ -2,14 +2,14 @@ Welcome to the MagicMirror wiki!
 
 ## Table of Contents
 
-* [MagicMirror](#Magicmirror)
-* [Google Home Doorbell](#google-home-doorbell)
+* [MagicMirror](#Magicmirror-sparkles)
+* [Google Home Doorbell](#google-home-doorbell-door-bell)
 * [Security Camera](#security-camera)
 
 
 ***
 
-## MagicMirror 
+## MagicMirror :sparkles:
 
 ### Hardware :hammer_and_wrench:
 * Raspberry Pi 4 Model B 2GB RAM
@@ -36,7 +36,7 @@ Welcome to the MagicMirror wiki!
 ***
 
 
-## Google Home Doorbell
+## Google Home Doorbell :door: :bell:
 
 ### Hardware :hammer_and_wrench:
 * [RF Reciever Kit](https://www.amazon.co.uk/gp/product/B00UL3FRGS/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) or standalone RXB6 433MHz wireless receiver WITH aerial
