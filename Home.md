@@ -20,8 +20,8 @@ Welcome to the MagicMirror wiki!
 * [Micro HMDI to HMDI](https://www.amazon.co.uk/gp/product/B014I8TZXW/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
 
 ### Software :floppy_disk:
-*
-*
+* node
+* git
 
 #### crontab schedules:
 `crontab -e`
