@@ -1,6 +1,6 @@
 Welcome to the MagicMirror wiki!
 
-## Table of Contents
+# Table of Contents
 
 * [MagicMirror](#Magicmirror-sparkles)
 * [Google Home Doorbell](#google-home-doorbell-door-bell)
