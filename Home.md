@@ -11,7 +11,7 @@ Welcome to the MagicMirror wiki!
 
 ## MagicMirror :sparkles:
 
-[ ![MagicMirror](images/MagicMirror.png) ](images/MagicMirror.png) =100x250
+[ ![MagicMirror](images/MagicMirror.png) ](images/MagicMirror.png =100x250)
 
 ### Hardware :hammer_and_wrench:
 * Raspberry Pi 4 Model B 2GB RAM
