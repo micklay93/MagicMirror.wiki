@@ -10,6 +10,7 @@ Welcome to the MagicMirror wiki!
 ***
 
 ## MagicMirror :sparkles:
+<img src="images/MagicMirror.png" width="480">
 
 ### Hardware :hammer_and_wrench:
 * Raspberry Pi 4 Model B 2GB RAM
@@ -18,16 +19,20 @@ Welcome to the MagicMirror wiki!
 * [USB Type C](https://www.amazon.co.uk/gp/product/B07D7PM1VN/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1) cable for power
 * [Micro HMDI to HMDI](https://www.amazon.co.uk/gp/product/B014I8TZXW/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
 
-<IMAGE OF MIRROR HERE>
-
 ### Software :floppy_disk:
-*
-*
+* node
+* git
 
 #### crontab schedules:
 `crontab -e`
 
 ```
+30 22 * * * /home/pi/powerOffScreen.sh
+
+30 7 * * * /home/pi/powerOnScreen.sh
+
+31 7 * * * /home/pi/truncateLogFiles.sh
+
 0 * * * * /home/pi/Camera/downloadDailyFootage.sh
 
 0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
