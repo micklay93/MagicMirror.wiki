@@ -9,9 +9,9 @@ Welcome to the MagicMirror wiki!
 
 ***
 
-## MagicMirror
+## MagicMirror 
 
-### Hardware
+### Hardware :hammer_and_wrench
 * Raspberry Pi 4 Model B 2GB RAM
 * Monitor Display
 * [SD Card](https://www.amazon.co.uk/gp/product/B073JWXGNT/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
@@ -20,7 +20,7 @@ Welcome to the MagicMirror wiki!
 
 <IMAGE OF MIRROR HERE>
 
-### Software
+### Software :floppy_disk:
 *
 *
 
@@ -38,12 +38,12 @@ Welcome to the MagicMirror wiki!
 
 ## Google Home Doorbell
 
-### Hardware
+### Hardware :hammer_and_wrench
 * [RF Reciever Kit](https://www.amazon.co.uk/gp/product/B00UL3FRGS/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) or standalone RXB6 433MHz wireless receiver WITH aerial
 * [Doorbell](https://www.amazon.co.uk/gp/product/B01LQBRJFA/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) that transmits correct frequency
 * [Wiring](https://www.amazon.co.uk/gp/product/B01ERP6WL4/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1) if needed
 
-### Software
+### Software :floppy_disk:
 * [Pushover](https://pushover.net/) used for device notifications
 * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a service for controlling Google Home devices
 
