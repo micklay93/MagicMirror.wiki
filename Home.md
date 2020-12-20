@@ -3,6 +3,15 @@ Welcome to the MagicMirror wiki!
 # Table of Contents
 
 * [MagicMirror](#Magicmirror-sparkles)
+    - [Introduction](#introduction)
+    - [Hardware](#Hardware-hammer_and_wrench)
+    - [Software](#Software-floppy_disk)
+    - [](#)
+    - [](#)
+    - [](#)
+    - [](#)
+    - [](#)
+    - [](#)
 * [Google Home Doorbell](#google-home-doorbell-door-bell)
 * [Security Camera](#security-camera-video_camera)
 
@@ -15,6 +24,12 @@ Welcome to the MagicMirror wiki!
 
 
 ## MagicMirror :sparkles:
+
+### Introduction
+*
+*
+*
+
 <img src="images/MagicMirror.png" width="480">
 
 ### Hardware :hammer_and_wrench:
