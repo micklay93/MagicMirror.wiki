@@ -339,12 +339,13 @@ My Node-RED Flow:
 * The main bulk of this component has its own [repo](https://github.com/micklay93/SecurityCamera/wiki)
 * I wanted to have a Camera with 2-way Audio, Motion detection & Night vision. But not pay for the subscriptions that go with them to use their own cloud storage when I already pay and have my own.
 
-
 ### Hardware :hammer_and_wrench:
-
+* [16GB Micro SD Card](https://www.amazon.co.uk/gp/product/B073K14CVB/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
+* [YI Outdoor Camera 1080p](https://www.amazon.co.uk/gp/product/B0794TN8J5/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
 ### Software :floppy_disk:
-
+* [Cracked OS](https://github.com/shadow-1/yi-hack-v3)
+* [SecurityCamera repo](https://github.com/micklay93/SecurityCamera/wiki)
 
 
 ***
