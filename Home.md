@@ -336,9 +336,9 @@ My Node-RED Flow:
 ## Security Camera :video_camera:
 
 ### Introduction
-*
-*
-*
+* The main bulk of this component has its own [repo](https://github.com/micklay93/SecurityCamera/wiki)
+* I wanted to have a Camera with 2-way Audio, Motion detection & Night vision. But not pay for the subscriptions that go with them to use their own cloud storage when I already pay and have my own.
+
 
 ### Hardware :hammer_and_wrench:
 
