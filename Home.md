@@ -114,16 +114,16 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 * [Pushover](https://pushover.net/) used for device notifications
 * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a service for controlling Google Home devices
 
-<img src="images/nodeREDflow.png" width="680">
-
 ### Wiring Diagram:
 <img src="images/RpiDoorbellWiring.png" width="680">
 
 When fitting this for reals you may want to soldier wires where appropriate and not use a bread board.
 
-To control text-to-speech from node-RED to your Google Home device, use the [Cast Module](https://github.com/Hypnos3/node-red-contrib-cast) module.
-
 ### My Node-RED Flow:
+
+<img src="images/nodeREDflow.png" width="680">
+
+To control text-to-speech from node-RED to your Google Home device, use the [Cast Module](https://github.com/Hypnos3/node-red-contrib-cast) module.
 
 <details>
   <summary>Click to Expand...</summary>
