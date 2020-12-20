@@ -1,4 +1,4 @@
-Welcome to the MagicMirror wiki!
+Welcome to the MagicMirror wiki containing some projects done over lockdown(s)...  2020 ™️ 
 
 # Table of Contents
 
@@ -9,6 +9,7 @@ Welcome to the MagicMirror wiki!
     - [Scripts](#scripts)
     - [Crontab Schedules](#crontab-schedules)
     - [MagicMirror Modules Used](#MagicMirror-Modules-Used)
+    - [Autostart on Boot](#Autostart-on-Boot)
     - [](#)
 * [Google Home Doorbell](#google-home-doorbell-door-bell)
     - [Introduction](#introduction-1)
@@ -16,12 +17,14 @@ Welcome to the MagicMirror wiki!
     - [Software](#software-floppy_disk-1)
     - [Wiring Diagram](#Wiring-Diagram)
     - [My Node-RED Flow](#My-Node-RED-Flow)
+    - [Scripts](#scripts-1)
     - [](#)
 * [Security Camera](#security-camera-video_camera)
     - [Introduction](#introduction-2)
     - [Hardware](#hardware-hammer_and_wrench-2)
     - [Software](#software-floppy_disk-2)
     - [](#)
+* [Credits](#credits)
 
 
 
@@ -52,11 +55,11 @@ Welcome to the MagicMirror wiki!
 #### Scripts:
 Description                                      | Script                                       
 :------------------------------------------------|:-------------------------------
-Powers off the display monitor for night | 30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOffScreen.sh)
-Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOnScreen.sh)
-Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/truncateLogFiles.sh)
-Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/downloadDailyFootage.sh)
-Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/deleteOldFootage.sh)
+Powers off the display monitor for night | 30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOffScreen.sh)
+Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOnScreen.sh)
+Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/truncateLogFiles.sh)
+Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/downloadDailyFootage.sh)
+Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/deleteOldFootage.sh)
 
 #### Crontab Schedules:
 
@@ -78,7 +81,20 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 * [MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats)
 * [Other 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules)
 
-
+#### Autostart on Boot:
+`sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
+```
+@lxpanel --profile LXDE-pi
+@pcmanfm --desktop --profile LXDE-pi
+@xscreensaver -no-splash
+@/home/pi/GoogleHomeDoorbell/doorbell.sh &
+point-rpi
+@xrandr --output HDMI-1 --rotate right
+@xset s noblank
+@xset s off
+@xset -dpms
+@unclutter -display :0 -idle 3 -root -noevents
+```
 
 
 ***
@@ -115,7 +131,7 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a service for controlling Google Home devices
 
 ### Wiring Diagram:
-<img src="images/RpiDoorbellWiring.png" width="680">
+<img src="images/RpiDoorbellWiring.png" width="480">
 
 When fitting this for reals you may want to soldier wires where appropriate and not use a bread board.
 
@@ -336,6 +352,13 @@ To control text-to-speech from node-RED to your Google Home device, use the [Cas
 ```
 </details>
 
+#### Scripts:
+
+Description                                      | Script                                       
+:------------------------------------------------|:-------------------------------
+Script to output what your doorbell RF ID is | [getDoorbellRfCode.sh](https://github.com/micklay93/MagicMirror/blob/main/src/GoogleHomeDoorbell/scripts/getDoorbellRfCode.sh)
+This always running due to `while true;` this is what listens for the doorbells RF transmission on button press | [doorbell.sh](https://github.com/micklay93/MagicMirror/blob/main/src/GoogleHomeDoorbell/scripts/doorbell.sh)
+Triggers node-RED flow by changing the Pi's GPIO pin outputs | [triggerGoogleHome.py](https://github.com/micklay93/MagicMirror/blob/main/src/GoogleHomeDoorbell/scripts/triggerGoogleHome.py)
 
 
 ***
@@ -354,8 +377,12 @@ To control text-to-speech from node-RED to your Google Home device, use the [Cas
 * [YI Outdoor Camera 1080p](https://www.amazon.co.uk/gp/product/B0794TN8J5/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
 ### Software :floppy_disk:
-* [Cracked OS](https://github.com/shadow-1/yi-hack-v3)
+* [Cracked OS Firmware](https://github.com/micklay93/SecurityCamera/tree/main/Firmware)
 * [SecurityCamera repo](https://github.com/micklay93/SecurityCamera/wiki)
 
 
 ***
+
+## Credits
+* https://magicmirror.builders/
+* https://github.com/ninjablocks/433Utils/tree/master/RPi_utils
