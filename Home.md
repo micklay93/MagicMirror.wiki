@@ -9,6 +9,7 @@ Welcome to the MagicMirror wiki containing some projects done over lockdown(s)..
     - [Scripts](#scripts)
     - [Crontab Schedules](#crontab-schedules)
     - [MagicMirror Modules Used](#MagicMirror-Modules-Used)
+    - [Autostart on Boot](#Autostart-on-Boot)
     - [](#)
 * [Google Home Doorbell](#google-home-doorbell-door-bell)
     - [Introduction](#introduction-1)
@@ -80,7 +81,20 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 * [MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats)
 * [Other 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules)
 
-
+#### Autostart on Boot:
+`sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
+```
+@lxpanel --profile LXDE-pi
+@pcmanfm --desktop --profile LXDE-pi
+@xscreensaver -no-splash
+@/home/pi/GoogleHomeDoorbell/doorbell.sh &
+point-rpi
+@xrandr --output HDMI-1 --rotate right
+@xset s noblank
+@xset s off
+@xset -dpms
+@unclutter -display :0 -idle 3 -root -noevents
+```
 
 
 ***
