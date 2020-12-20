@@ -16,6 +16,7 @@ Welcome to the MagicMirror wiki!
     - [Software](#software-floppy_disk-1)
     - [Wiring Diagram](#Wiring-Diagram)
     - [My Node-RED Flow](#My-Node-RED-Flow)
+    - [Scripts](#scripts-1)
     - [](#)
 * [Security Camera](#security-camera-video_camera)
     - [Introduction](#introduction-2)
@@ -336,6 +337,13 @@ To control text-to-speech from node-RED to your Google Home device, use the [Cas
 ```
 </details>
 
+#### Scripts:
+
+Description                                      | Script                                       
+:------------------------------------------------|:-------------------------------
+Script to output what your doorbell RF ID is | [getDoorbellRfCode.sh](https://github.com/micklay93/MagicMirror/blob/main/src/GoogleHomeDoorbell/scripts/getDoorbellRfCode.sh)
+This always running due to `while true;` this is what listens for the doorbells RF transmission on button press | [doorbell.sh](https://github.com/micklay93/MagicMirror/blob/main/src/GoogleHomeDoorbell/scripts/doorbell.sh)
+Triggers node-RED flow by changing the Pi's GPIO pin outputs | [triggerGoogleHome.py](https://github.com/micklay93/MagicMirror/blob/main/src/GoogleHomeDoorbell/scripts/triggerGoogleHome.py)
 
 
 ***
