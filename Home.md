@@ -14,6 +14,7 @@ Welcome to the MagicMirror wiki!
     - [Introduction](#introduction-1)
     - [Hardware](#hardware-hammer_and_wrench-1)
     - [Software](#software-floppy_disk-1)
+    - [My Node-RED Flow](#My-Node-RED-Flow)
     - [](#)
 * [Security Camera](#security-camera-video_camera)
     - [Introduction](#introduction-2)
@@ -116,9 +117,10 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 
 To control text-to-speech from node-RED to your Google Home device, use the [Cast Module](https://github.com/Hypnos3/node-red-contrib-cast) module.
 
+### My Node-RED Flow:
 
 <details>
-  <summary>My Node-RED Flow:</summary>
+  <summary>Click to Expand...</summary>
 
 ```yaml
 [{
