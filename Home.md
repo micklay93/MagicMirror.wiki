@@ -23,6 +23,7 @@ Welcome to the MagicMirror wiki!
     - [Hardware](#hardware-hammer_and_wrench-2)
     - [Software](#software-floppy_disk-2)
     - [](#)
+* [Credits](#credits)
 
 
 
