@@ -109,13 +109,13 @@ point-rpi
 * When the doorbell is pressed, its rings as normal; but it also uses Google text-to-speech so my Google Home notifies around my house "`DING DONG! there is someone at your Front Door`"; and a Push notification is sent to my phone so I know when someone is at the door when I am not in. 
 
 ```
-                       |-----------------------|        |-----------|
-               |------>|Doorbell Transceiver   |------->| Ding Dong!|
-|----------|   |       |-----------------------|        |-----------|
-| Doorbell |----
-|----------|   |       |-----------------------|        |------------------|        |------------------|
-               |------>|MagicMirror Transceiver|------->|Notify Google Home|------->|Push Notifications|
-                       |-----------------------|        |------------------|        |------------------|
+                           |-----------------------|        |-----------|
+                  |------->|Doorbell Transceiver   |------->| Ding Dong!|
+|----------|      |        |-----------------------|        |-----------|
+| Doorbell |------>
+|----------|      |        |-----------------------|        |------------------|        |------------------|
+                  |------->|MagicMirror Transceiver|------->|Notify Google Home|------->|Push Notifications|
+                           |-----------------------|        |------------------|        |------------------|
 ```
 
 
