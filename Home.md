@@ -7,7 +7,12 @@ Welcome to the MagicMirror wiki!
 * [Security Camera](#security-camera-video_camera)
 
 
+
+
 ***
+
+
+
 
 ## MagicMirror :sparkles:
 <img src="images/MagicMirror.png" width="480">
@@ -19,11 +24,9 @@ Welcome to the MagicMirror wiki!
 * [USB Type C](https://www.amazon.co.uk/gp/product/B07D7PM1VN/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1) cable for power
 * [Micro HMDI to HMDI](https://www.amazon.co.uk/gp/product/B014I8TZXW/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
 
-
 ### Software :floppy_disk:
 * node
 * git
-
 
 #### Scripts:
 Description                                      | Script                                       
@@ -33,8 +36,6 @@ Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.s
 Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/truncateLogFiles.sh)
 Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/downloadDailyFootage.sh)
 Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/deleteOldFootage.sh)
-
-
 
 #### Crontab Schedules:
 
@@ -47,7 +48,21 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
 ```
 
+#### MagicMirror Modules Used:
+* [Default Modules](https://github.com/MichMich/MagicMirror/tree/master/modules/default)
+* [MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe)
+* [MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute)
+* [MMM-HTMLBox](https://github.com/ulrichwisser/MMM-HTMLSnippet)
+* [MMM-Logging](https://github.com/shbatm/MMM-Logging)
+* [MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats)
+* [Other 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules)
+
+
+
+
 ***
+
+
 
 
 ## Google Home Doorbell :door: :bell:
@@ -274,7 +289,13 @@ Node-RED Flow:
 }]
 ```
 
+
+
+
 ***
+
+
+
 
 ## Security Camera :video_camera:
 
