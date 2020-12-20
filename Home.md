@@ -1,4 +1,4 @@
-Welcome to the MagicMirror wiki containing some projects done over lockdown(s)...
+Welcome to the MagicMirror wiki containing some projects done over lockdown(s)...  2020 ™️ 
 
 # Table of Contents
 
