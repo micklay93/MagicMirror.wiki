@@ -124,7 +124,7 @@ point-rpi
 * [RF Reciever Kit](https://www.amazon.co.uk/gp/product/B00UL3FRGS/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) or standalone RXB6 433MHz wireless receiver WITH aerial
 * [Doorbell](https://www.amazon.co.uk/gp/product/B01LQBRJFA/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) that transmits correct frequency
 * [Wiring](https://www.amazon.co.uk/gp/product/B01ERP6WL4/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1) if needed
-* [Google Next Mini](https://store.google.com/gb/product/google_nest_mini?gclid=Cj0KCQiAifz-BRDjARIsAEElyGINygADZ9Im88vvAkN64FhxvolL_sFh0I0IIQBNZ1hrKc_R6Kj6QxwaAhNHEALw_wcB&gclsrc=aw.ds); _you can use any nest audio device_
+* [Google Nest Mini](https://store.google.com/gb/product/google_nest_mini?gclid=Cj0KCQiAifz-BRDjARIsAEElyGINygADZ9Im88vvAkN64FhxvolL_sFh0I0IIQBNZ1hrKc_R6Kj6QxwaAhNHEALw_wcB&gclsrc=aw.ds); _you can use any Nest audio device_
  
 ### Software :floppy_disk:
 * [Pushover](https://pushover.net/) used for device notifications
