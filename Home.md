@@ -362,7 +362,7 @@ Triggers node-RED flow by changing the Pi's GPIO pin outputs | [triggerGoogleHom
 * [YI Outdoor Camera 1080p](https://www.amazon.co.uk/gp/product/B0794TN8J5/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
 ### Software :floppy_disk:
-* [Cracked OS](https://github.com/shadow-1/yi-hack-v3)
+* [Cracked OS Firmware](https://github.com/micklay93/SecurityCamera/tree/main/Firmware)
 * [SecurityCamera repo](https://github.com/micklay93/SecurityCamera/wiki)
 
 
