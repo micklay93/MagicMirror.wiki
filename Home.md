@@ -52,11 +52,11 @@ Welcome to the MagicMirror wiki!
 #### Scripts:
 Description                                      | Script                                       
 :------------------------------------------------|:-------------------------------
-Powers off the display monitor for night | 30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOffScreen.sh)
-Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOnScreen.sh)
-Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/truncateLogFiles.sh)
-Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/downloadDailyFootage.sh)
-Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/deleteOldFootage.sh)
+Powers off the display monitor for night | 30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOffScreen.sh)
+Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOnScreen.sh)
+Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/truncateLogFiles.sh)
+Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/downloadDailyFootage.sh)
+Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/deleteOldFootage.sh)
 
 #### Crontab Schedules:
 
