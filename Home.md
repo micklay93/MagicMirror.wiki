@@ -117,7 +117,7 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi#running-as-a-service) as a service for controlling Google Home devices
 
 ### Wiring Diagram:
-<img src="images/RpiDoorbellWiring.png" width="680">
+<img src="images/RpiDoorbellWiring.png" width="480">
 
 When fitting this for reals you may want to soldier wires where appropriate and not use a bread board.
 
