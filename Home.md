@@ -368,3 +368,7 @@ Triggers node-RED flow by changing the Pi's GPIO pin outputs | [triggerGoogleHom
 
 
 ***
+
+## Credits
+* https://magicmirror.builders/
+* https://github.com/ninjablocks/433Utils/tree/master/RPi_utils
