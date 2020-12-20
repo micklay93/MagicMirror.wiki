@@ -55,11 +55,11 @@ Welcome to the MagicMirror wiki containing some projects done over lockdown(s)..
 #### Scripts:
 Description                                      | Script                                       
 :------------------------------------------------|:-------------------------------
-Powers off the display monitor for night | 30 22 * * * /home/pi/MagicMirror/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOffScreen.sh)
-Powers on the display monitor for morning | 30 7 * * * /home/pi/MagicMirror/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOnScreen.sh)
-Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/MagicMirror/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/truncateLogFiles.sh)
-Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/SecurityCameras/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/downloadDailyFootage.sh)
-Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/SecurityCameras/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/deleteOldFootage.sh)
+Powers off the display monitor for night | [powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOffScreen.sh)
+Powers on the display monitor for morning | [powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOnScreen.sh)
+Truncates logs so the don't grow and cause storage space issues | [truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/truncateLogFiles.sh)
+Downloads footage from Security Cameras and uploads to Cloud | [downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/downloadDailyFootage.sh)
+Deletes old Security Camera footage so it doesn't cause storage space issues | [deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/deleteOldFootage.sh)
 
 #### Crontab Schedules:
 
