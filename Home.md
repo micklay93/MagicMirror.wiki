@@ -32,9 +32,7 @@ Welcome to the MagicMirror wiki!
 ## MagicMirror :sparkles:
 
 ### Introduction
-*
-*
-*
+* This was built to act as a "master" control unit for my Smart Home. It controls the MagicMirror display, Doorbell & push notifications, and security camera footage. It is built upon the [MagicMirror Builders](https://magicmirror.builders/) repo. 
 
 <img src="images/MagicMirror.png" width="480">
 
