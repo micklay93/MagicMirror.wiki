@@ -19,20 +19,33 @@ Welcome to the MagicMirror wiki!
 * [USB Type C](https://www.amazon.co.uk/gp/product/B07D7PM1VN/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1) cable for power
 * [Micro HMDI to HMDI](https://www.amazon.co.uk/gp/product/B014I8TZXW/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
 
+
 ### Software :floppy_disk:
 * node
 * git
 
-#### crontab schedules:
 
+#### Scripts:
+Description                                      | Script                                       
+:------------------------------------------------|:-------------------------------
+Powers off the display monitor for night | 30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOffScreen.sh)
+Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOnScreen.sh)
+Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/truncateLogFiles.sh)
+Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/downloadDailyFootage.sh)
+Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/deleteOldFootage.sh)
+
+
+
+#### Crontab Schedules:
 
 `crontab -e`                                         
-:------------------------------------------------
-30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOffScreen.sh)
-30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOnScreen.sh)
-31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/truncateLogFiles.sh)
-0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/downloadDailyFootage.sh)
-0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/deleteOldFootage.sh)
+```
+30 22 * * * /home/pi/powerOffScreen.sh
+30 7 * * * /home/pi/powerOnScreen.sh
+31 7 * * * /home/pi/truncateLogFiles.sh
+0 * * * * /home/pi/Camera/downloadDailyFootage.sh
+0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
+```
 
 ***
 
