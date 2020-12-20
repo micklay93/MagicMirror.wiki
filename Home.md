@@ -88,7 +88,7 @@ Deletes old Security Camera footage so it doesn't cause storage space issues | 0
 ## Google Home Doorbell :door: :bell:
 
 ### Introduction
-* To create my own "Smart doorbell" without the cost of a buying a Google Ring (+ subscription) with features I didn't need. I created the below for my requirements. When a wireless doorbell is pressed/rung, it transmits an RF frequency that its counter-part transceiver unit is listening for and acts upon; DING DONG! As well as the doorbell RF transceiver, the MagicMirror has once of its own to do "Smarter" actions with. I chose this approach so that if the MagicMirror/Wi-Fi was down, the doorbell would still work due to having its own RF transceiver. 
+* To create my own "Smart doorbell" without the cost of a buying a Google Ring (+ subscription) 💰 💵  with features I didn't need. I created the below for my requirements. When a wireless doorbell is pressed/rung, it transmits an RF frequency that its counter-part transceiver unit is listening for and acts upon; DING DONG! As well as the doorbell RF transceiver, the MagicMirror has once of its own to do "Smarter" actions with. I chose this approach so that if the MagicMirror/Wi-Fi was down, the doorbell would still work due to having its own RF transceiver. 
 * When the doorbell is pressed, its rings as normal; but it also uses Google text-to-speech so my Google Home notifies around my house "`DING DONG! there is someone at your Front Door`"; and a Push notification is sent to my phone so I know when someone is at the door when I am not in. 
 
 ```
