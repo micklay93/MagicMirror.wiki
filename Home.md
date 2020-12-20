@@ -24,19 +24,15 @@ Welcome to the MagicMirror wiki!
 * git
 
 #### crontab schedules:
-`crontab -e`
 
-```
-30 22 * * * /home/pi/powerOffScreen.sh
 
-30 7 * * * /home/pi/powerOnScreen.sh
-
-31 7 * * * /home/pi/truncateLogFiles.sh
-
-0 * * * * /home/pi/Camera/downloadDailyFootage.sh
-
-0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
-```
+`crontab -e`                                         
+:------------------------------------------------
+30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOffScreen.sh)
+30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/powerOnScreen.sh)
+31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/truncateLogFiles.sh)
+0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/downloadDailyFootage.sh)
+0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/Scripts/deleteOldFootage.sh)
 
 ***
 
