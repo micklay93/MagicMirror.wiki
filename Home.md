@@ -58,18 +58,18 @@ Description                                      | Script
 Powers off the display monitor for night | 30 22 * * * /home/pi/[powerOffScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOffScreen.sh)
 Powers on the display monitor for morning | 30 7 * * * /home/pi/[powerOnScreen.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/powerOnScreen.sh)
 Truncates logs so the don't grow and cause storage space issues | 31 7 * * * /home/pi/[truncateLogFiles.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/truncateLogFiles.sh)
-Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/Camera/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/downloadDailyFootage.sh)
-Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/Camera/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/deleteOldFootage.sh)
+Downloads footage from Security Cameras and uploads to Cloud | 0 * * * * /home/pi/SecurityCameras/[downloadDailyFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/downloadDailyFootage.sh)
+Deletes old Security Camera footage so it doesn't cause storage space issues | 0 23 * * 0 /home/pi/SecurityCameras/[deleteOldFootage.sh](https://github.com/micklay93/MagicMirror/blob/main/src/MagicMirror/scripts/deleteOldFootage.sh)
 
 #### Crontab Schedules:
 
 `crontab -e`                                         
 ```
-30 22 * * * /home/pi/powerOffScreen.sh
-30 7 * * * /home/pi/powerOnScreen.sh
-31 7 * * * /home/pi/truncateLogFiles.sh
-0 * * * * /home/pi/Camera/downloadDailyFootage.sh
-0 23 * * 0 /home/pi/Camera/deleteOldFootage.sh
+30 22 * * * /home/pi/MagicMirror/powerOffScreen.sh
+30 7 * * * /home/pi/MagicMirror/powerOnScreen.sh
+31 7 * * * /home/pi/MagicMirror/truncateLogFiles.sh
+0 * * * * /home/pi/SecurityCameras/downloadDailyFootage.sh
+0 23 * * 0 /home/pi/SecurityCameras/deleteOldFootage.sh
 ```
 
 #### MagicMirror Modules Used:
